@@ -1,0 +1,19 @@
+# Clave de firma: nunca se sube
+clave.properties
+*.jks
+*.keystore
+clave-de-subida*
+
+# Archivos generados
+.gradle/
+build/
+local.properties
+*.apk
+*.aab
+*.log
+
+# Editores y sistema
+.idea/
+*.iml
+.DS_Store
+Thumbs.db

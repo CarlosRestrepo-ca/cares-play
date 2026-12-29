@@ -1,0 +1,43 @@
+﻿NOMBRE DE LA APP (máximo 30)
+Cares Play: Combina 3
+
+DESCRIPCIÓN CORTA (máximo 80)
+Une fichas, lanza combos y supera 100 niveles. Juega sin internet.
+
+DESCRIPCIÓN COMPLETA (máximo 4.000)
+Desliza, combina y haz explotar el tablero. Cares Play es un juego de combinar tres o más fichas iguales, con 100 niveles, piezas especiales y combos llenos de luz y color.
+
+CÓMO SE JUEGA
+Cambia de lugar dos fichas vecinas para juntar tres o más iguales. Cumple los objetivos de cada nivel antes de quedarte sin movimientos.
+
+PIEZAS ESPECIALES
+• Junta 4 en línea y crea un rayo que limpia una fila o una columna.
+• Forma una L o una T y crea una bomba.
+• Junta 5 en línea y consigue el arcoíris, que borra todas las fichas de un mismo tipo.
+• Intercambia dos piezas especiales entre sí y mira lo que pasa.
+
+100 NIVELES QUE SUBEN DE DIFICULTAD
+• Rompe hielo sencillo y doble.
+• Abre cajas de madera y cajas reforzadas.
+• Junta frutas, gemas, estrellas y tréboles.
+• Supera un nivel jefe cada diez niveles.
+• Consigue hasta 3 estrellas por nivel.
+
+AYUDAS PARA LOS MOMENTOS DIFÍCILES
+Usa el martillo, mezcla el tablero o suma 5 movimientos. Las ayudas se consiguen con las monedas que ganas jugando.
+
+JUEGA TRANQUILO
+• Funciona sin internet.
+• No muestra anuncios.
+• No tiene compras con dinero real.
+• No pide registro ni recoge tus datos.
+
+Tu avance se guarda en tu teléfono, así que puedes cerrar el juego y seguir después donde ibas.
+
+Creado por Carlos Restrepo Cardona.
+
+NOTAS DE LA VERSIÓN 1.0.0
+Primera versión de Cares Play: 100 niveles, piezas especiales, ayudas y juego sin internet.
+
+TEXTO ALTERNATIVO DEL GRÁFICO DESTACADO (máximo 140)
+Título Cares Play en 3D rodeado de fichas con una estrella, un diamante, una manzana, uvas, una naranja y un trébol.

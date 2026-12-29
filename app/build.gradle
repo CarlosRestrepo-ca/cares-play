@@ -1,0 +1,44 @@
+plugins { id "com.android.application" }
+
+// La clave de subida no va en este proyecto: se lee de clave.properties (ver LEEME.txt).
+def claveFile = rootProject.file("clave.properties")
+def clave = new Properties()
+if (claveFile.exists()) claveFile.withInputStream { clave.load(it) }
+
+android {
+    namespace "com.carlosrestrepodev.caresplay"
+    compileSdk 36
+    defaultConfig {
+        applicationId "com.carlosrestrepodev.caresplay"
+        minSdk 26
+        targetSdk 36
+        versionCode 1
+        versionName "1.0.0"
+        resourceConfigurations += ["es"]
+    }
+    signingConfigs {
+        release {
+            if (claveFile.exists()) {
+                storeFile rootProject.file(clave["archivo"])
+                storePassword clave["contrasena"]
+                keyAlias clave["alias"]
+                keyPassword clave["contrasena"]
+            }
+        }
+    }
+    buildTypes {
+        release {
+            minifyEnabled true
+            shrinkResources true
+            proguardFiles getDefaultProguardFile("proguard-android-optimize.txt")
+            if (claveFile.exists()) signingConfig signingConfigs.release
+        }
+    }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+    lint { abortOnError true; checkReleaseBuilds true }
+}
+
+dependencies {
+    implementation "androidx.webkit:webkit:1.14.0"
+    implementation "androidx.activity:activity:1.10.1"
+}
